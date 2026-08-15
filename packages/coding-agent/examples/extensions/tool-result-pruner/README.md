@@ -4,7 +4,7 @@ Keeps model context lean by bounding oversized tool results, with zero
 information loss. Calibrated on DeepSeek Harness defaults, with a key
 improvement: **pruned middles are recoverable** via spill-copy-on-prune.
 
-## Behavior
+## Behaviour
 
 For every tool result (any tool), each **text** content block passes through:
 
@@ -62,7 +62,7 @@ Optional `config.json` next to `index.ts`. All keys optional; defaults shown:
 
 Unknown keys and nonsensical budgets throw at load, falling back to defaults
 only when the file is missing/unreadable. `pruneSpillCopy: false` reverts to
-v1 behavior (pruned middles are permanently dropped, no spill file).
+v1 behaviour (pruned middles are permanently dropped, no spill file).
 
 ## Tests
 

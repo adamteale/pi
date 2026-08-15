@@ -39,7 +39,7 @@ test("medium result (>8K) is pruned with zero-loss spill copy when pruneSpillCop
   assert.equal(fs.__files.get(path)!.content, "m".repeat(20000), "file holds full output");
 });
 
-test("medium result with pruneSpillCopy=false is pruned WITHOUT a spill file (v1 behavior)", () => {
+test("medium result with pruneSpillCopy=false is pruned WITHOUT a spill file (v1 behaviour)", () => {
   const fs = makeFakeFs(0);
   const cfg = resolveConfig({ spillDir: "/tmp/spill-test", pruneSpillCopy: false });
   const handler = createToolResultHandler(cfg, { fs: fs.fs, now: () => 0 });

@@ -19,7 +19,7 @@ export interface SpillDeps {
 }
 
 export interface SpillOptions {
-  /** Unique id for this result (e.g. toolCallId); sanitized into the filename. */
+  /** Unique id for this result (e.g. toolCallId); sanitised into the filename. */
   id: string;
   spillDir: string;
   thresholdChars: number;

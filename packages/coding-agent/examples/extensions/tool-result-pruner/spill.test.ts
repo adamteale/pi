@@ -62,7 +62,7 @@ test("spill marker says grep not read (prevents recovery loop)", () => {
   assert.ok(!result.includes("read that file"), "marker must not say read");
 });
 
-test("ids with path-hostile characters are sanitized into safe filenames", () => {
+test("ids with path-hostile characters are sanitised into safe filenames", () => {
   const t = Date.now();
   const fs = makeFakeFs(t);
   const text = "x".repeat(150);
